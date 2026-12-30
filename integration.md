@@ -3,6 +3,8 @@ marp: true
 theme: gaia
 paginate: true
 math: katex
+title: Human Multisensory Perception
+description: How we see, hear, taste, smell and feel, and how the senses combine. Human-AI Interaction, NAIST.
 # style: |
 #   section {
 #     font-size: 22px;
@@ -67,6 +69,11 @@ Course website: https://bagustris.github.io/multisensory
 ---
 
 # Sensation vs. Perception
+<style scoped>
+{
+  font-size: 28px;
+}
+</style>
 
 **Sensation** — occurs when sensory receptors detect stimuli and convert them into neural signals sent to the brain.
 
@@ -127,7 +134,7 @@ Example: A phone screen lighting up is obvious in a dark movie theater, but unno
 
 ## Bottom-Up vs. Top-Down Processing
 
-![w:880](assets/figure_5.2_topdown_bottomup.jpg)
+![w:880 Bottom-up and top-down processing](assets/figure_5.2_topdown_bottomup.jpg)
 
 Top-down processing uses prior knowledge; bottom-up processing is driven by sensory input.
 
@@ -165,7 +172,7 @@ Simons & Chabris (1999): While counting basketball passes, nearly **half** of pa
 
 ## Inattentional Blindness
 
-![w:620](assets/figure_5.3_inattentional_blindness.jpg)
+![w:620 Inattentional blindness](assets/figure_5.3_inattentional_blindness.jpg)
 
 About ⅓ of participants missed a red cross on screen because attention was focused on black/white figures. (credit: Cory Zanker)
 
@@ -181,7 +188,7 @@ About ⅓ of participants missed a red cross on screen because attention was foc
 
 ## Müller-Lyer Illusion
 
-![w:800](assets/figure_5.4_muller_lyer.jpg)
+![w:800 Müller-Lyer illusion](assets/figure_5.4_muller_lyer.jpg)
 
 Lines appear to be different lengths although they are identical — a classic example of how top-down expectations shape perception.
 
@@ -201,15 +208,15 @@ Higher frequency = shorter wavelength; lower frequency = longer wavelength.
 
 ## Wave Amplitude and Wavelength
 
-![w:800](assets/figure_5.5_wave.jpg)
+![w:800 A wave with its crest, trough, wavelength and amplitude labeled](assets/figure_5.5_wave.jpg)
 
-Amplitude is measured from peak to trough; wavelength is measured peak to peak.
+Amplitude is measured from the center line to the peak (or trough); wavelength is measured peak to peak.
 
 ---
 
 ## Frequency and Wavelength
 
-![w:800](assets/figure_5.6_frequencies.jpg)
+![w:800 Waves from long wavelength and low frequency to short wavelength and high frequency](assets/figure_5.6_frequencies.jpg)
 
 Waves of differing wavelengths and frequencies. From top to bottom: wavelengths decrease, frequencies increase.
 
@@ -217,7 +224,7 @@ Waves of differing wavelengths and frequencies. From top to bottom: wavelengths 
 
 ## Light Waves: The Electromagnetic Spectrum
 
-![w:800](assets/figure_5.7_spectrum.jpg)
+![w:800 The electromagnetic spectrum with its small visible part](assets/figure_5.7_spectrum.jpg)
 
 Visible light is only a small portion of the full electromagnetic spectrum (380–740 nm). Other species detect beyond human range: honeybees (UV), some snakes (infrared).
 
@@ -225,7 +232,7 @@ Visible light is only a small portion of the full electromagnetic spectrum (380�
 
 ## Color and Wavelength
 
-![w:920](assets/figure_5.8_vis_spectrum.jpg)
+![w:920 The colors of visible light by wavelength](assets/figure_5.8_vis_spectrum.jpg)
 
 Different wavelengths correspond to different colors. Mnemonic: **ROYGBIV** ( Red, Orange, Yellow, Green, Blue, Indigo, and Violet).
 - Reds → longer wavelengths
@@ -247,7 +254,7 @@ Different wavelengths correspond to different colors. Mnemonic: **ROYGBIV** ( Re
 
 ## Loudness of Common Sounds
 
-<img src="assets/figure_5.9_aud_range.jpg" alt="Marp" width="500" align="left" />
+<img src="assets/figure_5.9_aud_range.jpg" alt="Loudness of common sounds in decibels" width="500" align="left" />
 
 Loudness levels of common sounds: ~⅓ of all hearing loss is due to noise exposure.
 
@@ -256,7 +263,7 @@ Loudness levels of common sounds: ~⅓ of all hearing loss is due to noise expos
 
 ## Vision: The Eye
 
-<img src="assets/figure_5.11_eye_anatomy.jpg" alt="Marp" width="600" align="right" />
+<img src="assets/figure_5.11_eye_anatomy.jpg" alt="Anatomy of the eye" width="600" align="right" />
 
 Our eyes gather sensory information for interpreting the world.
 
@@ -291,12 +298,12 @@ Cones (green) are concentrated in the fovea; rods (blue) cover the rest of the r
 | Function | Motion, low-light | Color, detail |
 
 
-![w:550](assets/figure_5.12_rods_cones.jpg)
+![w:550 Rods and cones in the retina](assets/figure_5.12_rods_cones.jpg)
 
 ---
 ## At the Optic Chiasm
 <!-- ![bg left w:660](assets/figure_5.13_optic_chiasm.jpg) -->
-<img src="assets/figure_5.13_optic_chiasm.jpg" alt="" width="600" align="right" />
+<img src="assets/figure_5.13_optic_chiasm.jpg" alt="Paths from both eyes to the brain, crossing at the optic chiasm" width="600" align="right" />
 
 Right-visual-field info goes to left hemisphere and vice versa. Processed in occipital lobe.
 
@@ -317,7 +324,7 @@ Both theories apply — trichromatic at the retina level; opponent-process furth
 
 ## Trichromatic Theory
 
-<img src="assets/figure_5.14_trichromatic.jpg" alt="Marp" width="560" align="right" />
+<img src="assets/figure_5.14_trichromatic.jpg" alt="Sensitivity curves of the three cone types" width="560" align="right" />
 
 Sensitivity curves for the three cone types. Red-green color blindness affects ~8% of European males.
 
@@ -325,7 +332,7 @@ Sensitivity curves for the three cone types. Red-green color blindness affects ~
 
 ## Negative Afterimage
 
-![w:550](assets/figure_5.16_afterimage.jpg)
+![w:550 Picture for the negative afterimage test](assets/figure_5.16_afterimage.jpg)
 
 Stare at the white dot for 30–60 seconds, then look at a white surface. The afterimage demonstrates opponent-process theory.
 
@@ -345,21 +352,21 @@ Stare at the white dot for 30–60 seconds, then look at a white surface. The af
 
 ## Linear Perspective (Monocular Depth Cue)
 
-![w:650](assets/figure_5.17_linear_perspec.jpg)
+![w:650 Parallel lines that meet in the distance](assets/figure_5.17_linear_perspec.jpg)
 
 We perceive depth in a 2-D image through monocular cues like converging parallel lines. *(credit: Marc Dalmulder)*
 
 ---
 
 # Hearing
-![w:760](assets/figure_5.18_ear_anatomy.jpg) 
+![w:760 Anatomy of the outer, middle and inner ear](assets/figure_5.18_ear_anatomy.jpg) 
 
 The ear: outer (pinna, tympanic membrane), middle (ossicles: malleus, incus, stapes), inner (cochlea, basilar membrane).
 
 ---
 
 ## How We Hear
-![w:760](assets/figure_5.18_ear_anatomy.jpg) 
+![w:760 Anatomy of the outer, middle and inner ear](assets/figure_5.18_ear_anatomy.jpg) 
 
 Sound waves → tympanic membrane → ossicles → oval window → cochlear fluid → **hair cells** → auditory nerve → brain (auditory cortex in temporal lobe)
 <style scoped>
@@ -389,7 +396,7 @@ Both apply: up to ~4,000 Hz, both rate and place contribute. Higher frequencies 
 ## Sound Localization
 
 <!-- ![bg left w:500](assets/figure_5.19_sound_local.jpg) -->
-<img src="assets/figure_5.19_sound_local.jpg" alt="Marp" width="500" align="right " />
+<img src="assets/figure_5.19_sound_local.jpg" alt="How the two ears locate a sound" width="500" align="right " />
 
 Sound localization uses both monaural and binaural cues.
 
@@ -424,7 +431,7 @@ At least **6 taste qualities**: sweet, salty, sour, bitter, **umami**, and fatty
 
 ## Taste Bud Anatomy
 
-![w:740](assets/figure_5.21_taste_bud.jpg)
+![w:740 Taste bud and tongue surface](assets/figure_5.21_taste_bud.jpg)
 
 (a) Taste receptor cells in a taste bud. 
 (b) Microscopic view of tongue surface.
@@ -444,7 +451,7 @@ At least **6 taste qualities**: sweet, salty, sour, bitter, **umami**, and fatty
 
 ### Olfactory Receptors
 
-<img src="assets/figure_5.22_olfac_recep.jpg" alt="Marp" width="540" align="left" />
+<img src="assets/figure_5.22_olfac_recep.jpg" alt="Olfactory receptors in the nose" width="540" align="left" />
 
 <br/>
 Hair-like olfactory receptor extensions protrude into the nasal mucous membrane to bind odor molecules.
@@ -475,7 +482,7 @@ Free nerve endings also detect **temperature (thermoception)** and **pain (nocic
 
 <!-- ![w:600 right](assets/figure_5.23_touch.jpg) -->
 
-<img src="assets/figure_5.23_touch.jpg" alt="Marp" width="800"  align="right" />
+<img src="assets/figure_5.23_touch.jpg" alt="Touch receptors in the skin" width="800"  align="right" />
 
 Multiple receptor types in the skin respond to different touch stimuli. Signals travel via spinal cord to **somatosensory cortex** (postcentral gyrus).
 
@@ -496,7 +503,7 @@ Pain is adaptive — signals injury and motivates avoidance.
 ## Vestibular, Proprioceptive & Kinesthetic
 
 <!-- ![w:500](assets/figure_5.24_vestibular.jpg) -->
-<img src="assets/figure_5.24_vestibular.jpg" alt="Marp" width="500" align="right" />
+<img src="assets/figure_5.24_vestibular.jpg" alt="Vestibular organs in the inner ear" width="500" align="right" />
 Vestibular organs (utricle, saccule, semicircular canals) next to the cochlea in the inner ear.
 
 - **Vestibular sense** — balance and head/body orientation
@@ -521,7 +528,7 @@ Key idea: perception is an active construction, not a passive recording.
 
 ## Figure-Ground Relationship
 
-<img src="assets/figure_ground.png" alt="Marp" width="500" align="left" />
+<img src="assets/figure_ground.png" alt="Rubin vase: a white vase or two black faces" width="420" align="left" />
 
 <br/>
  The Rubin vase: perception alternates between a vase (white figure) and two faces (black figure), depending on what is perceived as figure vs. ground.
@@ -530,7 +537,7 @@ Key idea: perception is an active construction, not a passive recording.
 
 ## Proximity
 
-![w:800](assets/figure_5.26_proximity.jpg)
+![w:800 Circles grouped by proximity](assets/figure_5.26_proximity.jpg)
 
 **Proximity**: things close to each other tend to be grouped together. Left: one block; right: three columns.
 
@@ -538,7 +545,7 @@ Key idea: perception is an active construction, not a passive recording.
 
 ## Similarity
 
-<img src="assets/figure_5.27_similarity.jpg" alt="Marp" width="500" align="left" />
+<img src="assets/figure_5.27_similarity.jpg" alt="Circles grouped by color" width="500" align="left" />
 
 **Similarity**: like elements are grouped together. We perceive alternating colored rows rather than a grid.
 
@@ -548,7 +555,7 @@ Key idea: perception is an active construction, not a passive recording.
 
 **Good continuation**: we perceive two overlapping lines, not four separate line segments.
 **Closure**: we perceive complete shapes (circle, rectangle) even when parts are missing.
-![h:300](assets/figure_5.28_continuity.jpg)  ![h:300](assets/figure_5.29_closure.jpg) 
+![h:300 Two overlapping lines](assets/figure_5.28_continuity.jpg)  ![h:300 Incomplete circle and rectangle](assets/figure_5.29_closure.jpg) 
 <!-- <img src="assets/figure_5.29_closure.jpg" alt="Marp" width="400" align="right" /> -->
 
 

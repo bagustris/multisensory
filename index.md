@@ -1,7 +1,10 @@
 # Multisensory Communicative AI
 
 This repository contains the resources for the course "Human-AI Interaction", subcourse "Multisensory Communicative AI". It contains two materials below:
- - [Multisensory Communicative AI](integration.html)
- - [Multimodal Information Processing](computation.html)
+ - Human Multisensory Perception: [slides](integration.html)
+ - Multimodal Information Processing: [slides](computation.html) \| [PDF](computation.pdf)
 
-Multibench repo: [Multibench](https://github.com/human-ai-lab/multibench)
+Sources for both lectures: [References](reference.md)
+
+Multibench repo: [Multibench](https://github.com/human-ai-lab/multibench)  
+Speech and text toolkit: [Nkululeko](https://github.com/felixbur/nkululeko)
