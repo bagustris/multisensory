@@ -3,6 +3,8 @@ marp: true
 theme: gaia
 paginate: true
 math: katex
+title: Multimodal Information Processing
+description: How machines represent, align and fuse speech, vision, text and touch. Human-AI Interaction, NAIST.
 ---
 
 # Human-AI Interaction: 
@@ -19,6 +21,11 @@ Course website: https://bagustris.github.io/multisensory
 ---
 
 ## Overview
+<style scoped>
+{
+  font-size: 28px;
+}
+</style>
 
 This lecture covers the **computational** side of multimodal AI:
 
@@ -29,9 +36,8 @@ This lecture covers the **computational** side of multimodal AI:
 5. Fusion methods and architectures in practice
 6. Benchmarking, evaluation, and open questions
 
-```markdown
-Liang, Zadeh & Morency (2024), Foundations & Trends in MML*, ACM Computing Surveys; Obrist & Velasco (2025), Multisensory Experiences, CACM; MultiBench/MultiZoo (NeurIPS 2021, JMLR 2022).
-```
+<small>**Sources:** Liang, Zadeh & Morency (2024), *Foundations & Trends in MML*, ACM Computing Surveys; Obrist & Velasco (2025), *Multisensory Experiences*, CACM; MultiBench/MultiZoo (NeurIPS 2021, JMLR 2022).</small>
+
 <!-- ```
 maller text in Marp:
     
@@ -51,6 +57,11 @@ p { font-size: 0.75em; }
 ---
 
 ## What is a Modality?
+<style scoped>
+{
+  font-size: 28px;
+}
+</style>
 
 A **modality** is a way in which a natural phenomenon is perceived or expressed.
 
@@ -81,6 +92,11 @@ Humans naturally integrate multiple senses. Machines benefit too:
 ---
 
 ## From Human Perception to Machine Processing
+<style scoped>
+{
+  font-size: 28px;
+}
+</style>
 
 The previous lecture (*Multisensory Communicative AI*) introduced the **human** side:
 - Sensation → Perception → Integration
@@ -442,7 +458,7 @@ A coffee brand experience starts before you open the package and continues long 
 ## Sensory Congruence and Key Concepts
 <style scoped>
 {
-  font-size: 28px;
+  font-size: 26px;
 }
 </style>
 When designing multisensory experiences, four perceptual concepts guide decisions:
@@ -724,7 +740,7 @@ Plotting both reveals the **accuracy–robustness tradeoff**: some fusion method
 
 ---
 
-## Open Questions (Liang et al., 2024>9.1)
+## Open Questions (Liang et al., 2024, §9.1)
 <style scoped>
 {
   font-size: 32px;
